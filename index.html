@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поиск фильмов</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Поиск фильмов</h1>
+    <p>Найдите фильм по названию</p>
+
+    <form id="form">
+      <input id="query" type="text" placeholder="Например: Batman" required>
+      <button type="submit">🔍 Искать</button>
+    </form>
+  </header>
+
+  <p id="status">Введите название фильма</p>
+  <main id="movies"></main>
+
+  <p class="source">Данные: <a href="https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/" target="_blank">iTunes Search API</a></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
